@@ -2,6 +2,30 @@ import React, { useEffect, useState } from "react";
 
 const projects = [
   {
+    name: "StudentKit",
+    eyebrow: "10-IN-1 3D STUDENT SUPER APP · PWA",
+    description:
+      "An offline-ready student productivity PWA with 10 integrated tools, a multi-UI bento showcase, a dual-axis 3D rolling cylinder explorer, and custom time-travel portal transitions.",
+    stack: ["React 19", "Three.js", "TypeScript", "IndexedDB"],
+    live: "https://studentkit-mu.vercel.app/",
+    code: "https://github.com/shivathota1323/studentkit",
+    kind: "studentkit",
+    number: "01",
+    featured: true,
+  },
+  {
+    name: "Vyapaar Royale",
+    eyebrow: "ONLINE INDIAN BUSINESS BOARD GAME",
+    description:
+      "A funky full-screen 36-space Indian Business board game featuring WebRTC P2P multiplayer with invite links, smart AI bots, local 2–4 player mode, visible 4-tier rents, and persistent match history.",
+    stack: ["React 19", "TypeScript", "PeerJS", "Tailwind CSS"],
+    live: "https://vyapaar-royale.netlify.app/",
+    code: "https://github.com/shivathota1323/vyapaar-royale",
+    kind: "vyapaar",
+    number: "02",
+    featured: true,
+  },
+  {
     name: "ShopSphere",
     eyebrow: "MULTI-SELLER MARKETPLACE",
     description:
@@ -10,7 +34,7 @@ const projects = [
     live: "https://shop-sphere-mocha-rho.vercel.app/",
     code: "https://github.com/shivathota1323/shop_sphere",
     kind: "shop",
-    number: "01",
+    number: "03",
     featured: true,
   },
   {
@@ -22,7 +46,7 @@ const projects = [
     live: "https://rare-medicine-locator.vercel.app/",
     code: "https://github.com/shivathota1323/Rare-Medicine-locator",
     kind: "medicine",
-    number: "02",
+    number: "04",
     featured: true,
   },
   {
@@ -34,7 +58,7 @@ const projects = [
     live: "https://blog-app-shiva.vercel.app/",
     code: "https://github.com/shivathota1323/BLOG-APP",
     kind: "blog",
-    number: "03",
+    number: "05",
     featured: true,
   },
   {
@@ -46,7 +70,7 @@ const projects = [
     live: "https://mern-mini-app-two.vercel.app/",
     code: "https://github.com/shivathota1323/Mern-mini-app",
     kind: "employees",
-    number: "04",
+    number: "06",
     featured: true,
   },
   {
@@ -58,7 +82,7 @@ const projects = [
     live: "https://workloop-realtime-chat.vercel.app/",
     code: "https://github.com/WorkLoop-Developers/workloop-realtime-chat",
     kind: "workloop",
-    number: "05",
+    number: "07",
     featured: true,
   },
   {
@@ -70,7 +94,7 @@ const projects = [
     live: null,
     code: "https://github.com/shivathota1323/ATP_24eg112c60",
     kind: "articles",
-    number: "06",
+    number: "08",
     featured: false,
   },
 ];
@@ -107,6 +131,59 @@ function Arrow({ diagonal = false }) {
 }
 
 function ProjectArt({ kind }) {
+  if (kind === "studentkit")
+    return (
+      <div className="art-studentkit-window" aria-hidden="true">
+        <div className="art-sk-top">
+          <span>✦ STUDENTKIT / 10-IN-1</span>
+          <b>PWA ●</b>
+        </div>
+        <div className="art-sk-title">
+          Every tool.
+          <br />
+          <em>One living desk.</em>
+        </div>
+        <div className="art-sk-grid">
+          <i className="sk-indigo">Planner</i>
+          <i className="sk-cyan">Exams</i>
+          <i className="sk-emerald">Focus</i>
+          <i className="sk-violet">CGPA</i>
+          <i className="sk-amber">PDF</i>
+          <i className="sk-blue">Resume</i>
+        </div>
+        <div className="art-sk-foot">
+          <span>3D CYLINDER · TIME-TRAVEL</span>
+          <b>↗</b>
+        </div>
+      </div>
+    );
+  if (kind === "vyapaar")
+    return (
+      <div className="art-vyapaar-window" aria-hidden="true">
+        <div className="art-vy-top">
+          <span>BUSINESS INDIA / 36 SPACES</span>
+          <b>P2P LIVE ●</b>
+        </div>
+        <div className="art-vy-board">
+          <div className="art-vy-center">
+            <small>VYAPAAR</small>
+            <strong>ROYALE</strong>
+            <div className="art-vy-dice">
+              <i>⚅</i>
+              <i>⚂</i>
+            </div>
+          </div>
+          <span className="art-vy-chip vy-mumbai">Mumbai ₹8.5K</span>
+          <span className="art-vy-chip vy-goa">Goa ₹4K</span>
+          <span className="art-vy-chip vy-delhi">Delhi ₹6K</span>
+          <span className="art-vy-chip vy-kolkata">Kolkata ₹6.5K</span>
+        </div>
+        <div className="art-vy-foot">
+          <span>INVITE LINK · AI · OFFLINE</span>
+          <b>↗</b>
+        </div>
+      </div>
+    );
   if (kind === "shop")
     return (
       <div className="art-shop-window" aria-hidden="true">
